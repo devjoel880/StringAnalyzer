@@ -1,0 +1,7 @@
+@StringAnalyzer_HostAddress = http://localhost:5156
+
+GET {{StringAnalyzer_HostAddress}}/strings/
+Accept: application/json
+
+###
+GET {{StringAnalyzer_HostAddress}}/strings?min_length=abc
